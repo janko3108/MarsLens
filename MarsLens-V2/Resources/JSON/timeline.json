@@ -1,0 +1,84 @@
+[
+  {
+    "id": "perseverance-launch",
+    "rover": "Perseverance",
+    "title": "Launch of Mars 2020 Mission",
+    "summary": "The Atlas V 541 rocket successfully launched Perseverance toward Mars.",
+    "date": "2020-07-30",
+    "image": "https://images-assets.nasa.gov/image/PIA23948/PIA23948~orig.jpg",
+    "link": "https://mars.nasa.gov/mars2020/"
+  },
+  {
+    "id": "perseverance-landing",
+    "rover": "Perseverance",
+    "title": "Landing in Jezero Crater",
+    "summary": "The rover performed a flawless landing using the sky-crane maneuver.",
+    "date": "2021-02-18",
+    "image": "https://images-assets.nasa.gov/image/PIA24428/PIA24428~orig.jpg",
+    "link": "https://mars.nasa.gov/mars2020/"
+  },
+  {
+    "id": "perseverance-ingenuity-flight",
+    "rover": "Perseverance",
+    "title": "Ingenuity First Flight",
+    "summary": "Ingenuity completed the first powered flight on another planet.",
+    "date": "2021-04-19",
+    "image": "https://images-assets.nasa.gov/image/PIA24547/PIA24547~orig.jpg"
+  },
+  {
+    "id": "perseverance-sampling",
+    "rover": "Perseverance",
+    "title": "First Sample Collection",
+    "summary": "Perseverance drilled and sealed the first core sample.",
+    "date": "2021-09-06",
+    "image": "https://images-assets.nasa.gov/image/PIA24836/PIA24836~orig.jpg"
+  },
+  {
+    "id": "perseverance-delta",
+    "rover": "Perseverance",
+    "title": "Exploring the Delta Front",
+    "summary": "The rover explored sedimentary rocks from an ancient river delta.",
+    "date": "2022-04-20",
+    "image": "https://images-assets.nasa.gov/image/PIA24990/PIA24990~orig.jpg"
+  },
+  {
+    "id": "curiosity-landing",
+    "rover": "Curiosity",
+    "title": "Touchdown in Gale Crater",
+    "summary": "Curiosity landed using the same sky-crane system later adopted by Perseverance.",
+    "date": "2012-08-06",
+    "image": "https://images-assets.nasa.gov/image/PIA15994/PIA15994~orig.jpg"
+  },
+  {
+    "id": "curiosity-drill",
+    "rover": "Curiosity",
+    "title": "First Drill Sample",
+    "summary": "Curiosity drilled into Martian bedrock for the first time.",
+    "date": "2013-02-08",
+    "image": "https://images-assets.nasa.gov/image/PIA16836/PIA16836~orig.jpg"
+  },
+  {
+    "id": "opportunity-landing",
+    "rover": "Opportunity",
+    "title": "Landing in Meridiani Planum",
+    "summary": "The rover landed safely and began its long-lived mission.",
+    "date": "2004-01-25",
+    "image": "https://images-assets.nasa.gov/image/PIA05155/PIA05155~orig.jpg"
+  },
+  {
+    "id": "opportunity-victoria",
+    "rover": "Opportunity",
+    "title": "Victoria Crater Exploration",
+    "summary": "Opportunity investigated large sedimentary rock formations.",
+    "date": "2006-09-26",
+    "image": "https://images-assets.nasa.gov/image/PIA08815/PIA08815~orig.jpg"
+  },
+  {
+    "id": "spirit-landing",
+    "rover": "Spirit",
+    "title": "Spirit Lands in Gusev Crater",
+    "summary": "Spirit touched down and began exploration of an ancient lakebed.",
+    "date": "2004-01-04",
+    "image": "https://images-assets.nasa.gov/image/PIA05113/PIA05113~orig.jpg"
+  }
+]

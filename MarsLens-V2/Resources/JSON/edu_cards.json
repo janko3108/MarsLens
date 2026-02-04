@@ -1,0 +1,81 @@
+[
+  {
+    "id": "sol-basics",
+    "title": "What is a Mars sol?",
+    "body": "A sol is a Martian day. It is about 24 hours and 39 minutes long, slightly longer than an Earth day. Rover teams use sols instead of Earth days to schedule activities because rover power, thermal cycles, and lighting conditions follow the Martian day–night rhythm.",
+    "media": "https://images-assets.nasa.gov/image/PIA24545/PIA24545~orig.jpg"
+  },
+  {
+    "id": "camera-overview",
+    "title": "Rover cameras 101",
+    "body": "Navigation cameras help the rover avoid hazards. Hazcams watch the wheels and check for unsafe terrain. Science cameras capture high-resolution color images and spectra that reveal textures, minerals, and rock chemistry.",
+    "media": "https://images-assets.nasa.gov/image/PIA24429/PIA24429~orig.jpg"
+  },
+  {
+    "id": "mastcam",
+    "title": "Mastcam-Z: zoom eyes of Perseverance",
+    "body": "Mastcam-Z is a pair of zoomable cameras on Perseverance's mast. They provide panoramas, 3D surface models, and long-distance imaging. Engineers use these images to plan drives and identify scientifically important targets.",
+    "media": "https://images-assets.nasa.gov/image/PIA23876/PIA23876~orig.jpg"
+  },
+  {
+    "id": "image-transmission",
+    "title": "How images travel from Mars to your phone",
+    "body": "Most rover images first travel to an orbiter using a UHF antenna. The orbiter relays the data to Earth with a powerful high-gain antenna. Ground stations decode the signal into digital images used by scientists and the public.",
+    "media": "https://images-assets.nasa.gov/image/PIA23499/PIA23499~orig.jpg"
+  },
+  {
+    "id": "colors",
+    "title": "Why Mars photos look different colors",
+    "body": "Raw rover images are not color-corrected and may appear tinted. Engineers apply calibration targets to restore natural color. For geology, images may be ‘stretched’ to enhance subtle mineral differences invisible to the naked eye.",
+    "media": "https://images-assets.nasa.gov/image/PIA24426/PIA24426~orig.jpg"
+  },
+  {
+    "id": "bandwidth",
+    "title": "Data limits on the Red Planet",
+    "body": "Rovers operate under strict data budgets. High-resolution images are large, so mission teams prioritize what to send, balancing navigation needs, science requests, and storage limits on orbiters.",
+    "media": "https://images-assets.nasa.gov/image/PIA17766/PIA17766~orig.jpg"
+  },
+
+  {
+    "id": "supercam",
+    "title": "SuperCam: laser chemistry from meters away",
+    "body": "SuperCam fires a laser at rocks, vaporizing tiny amounts of material. Its spectrometers analyze the plasma to identify minerals. It also records sound, letting scientists hear Martian wind and laser impacts.",
+    "media": "https://images-assets.nasa.gov/image/PIA23754/PIA23754~orig.jpg"
+  },
+  {
+    "id": "sample-caching",
+    "title": "How Mars samples are stored for return",
+    "body": "Perseverance drills pencil-sized rock cores, seals them in titanium tubes, and deposits them in carefully mapped locations. These tubes are designed for future retrieval and return to Earth.",
+    "media": "https://images-assets.nasa.gov/image/PIA24806/PIA24806~orig.jpg"
+  },
+  {
+    "id": "entry-descent-landing",
+    "title": "The seven minutes of terror",
+    "body": "During landing, rovers experience intense heating, parachute deployment, retro-rockets, and the sky crane maneuver. Everything happens autonomously because radio signals take minutes to reach Mars.",
+    "media": "https://images-assets.nasa.gov/image/PIA24319/PIA24319~orig.jpg"
+  },
+  {
+    "id": "mars-weather",
+    "title": "What is the weather like on Mars?",
+    "body": "Mars weather is cold, dry, and extremely dusty. Temperatures swing widely from day to night. Seasonal global dust storms can dim sunlight and reduce power for solar-powered missions.",
+    "media": "https://images-assets.nasa.gov/image/PIA23499/PIA23499~orig.jpg"
+  },
+  {
+    "id": "geology-basics",
+    "title": "Reading Martian rocks",
+    "body": "Sedimentary layers can record ancient water. Veins and mineral deposits tell scientists about past groundwater. Rover images help reveal whether environments may once have been habitable.",
+    "media": "https://images-assets.nasa.gov/image/PIA25681/PIA25681~orig.jpg"
+  },
+  {
+    "id": "communication",
+    "title": "How rovers talk to Earth",
+    "body": "Rovers use both low-gain and high-gain antennas. High-gain antennas allow direct communication with Earth by steering their signal. But orbiter relays remain the most efficient method for large data transfers.",
+    "media": "https://images-assets.nasa.gov/image/PIA24428/PIA24428~orig.jpg"
+  },
+  {
+    "id": "radiation",
+    "title": "Radiation on Mars",
+    "body": "Without a protective magnetic field or thick atmosphere, Mars is exposed to cosmic radiation. Rovers carry radiation sensors to help scientists understand the risks for future astronauts.",
+    "media": "https://images-assets.nasa.gov/image/PIA23764/PIA23764~orig.jpg"
+  }
+]

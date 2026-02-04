@@ -1,0 +1,187 @@
+[
+  {
+    "difficulty": "easy",
+    "question": "What is a Martian day called?",
+    "options": ["Sol", "Cycle", "Orbit", "Loop"],
+    "correctIndex": 0
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which planet do Mars rovers explore?",
+    "options": ["Mars", "Jupiter", "Mercury", "The Moon"],
+    "correctIndex": 0
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which rover landed on Mars in 2021?",
+    "options": ["Curiosity", "Perseverance", "Spirit", "Phoenix"],
+    "correctIndex": 1
+  },
+  {
+    "difficulty": "easy",
+    "question": "Rovers on Mars are powered by:",
+    "options": ["Magic", "Solar power and nuclear batteries", "Gasoline", "Wind turbines"],
+    "correctIndex": 1
+  },
+  {
+    "difficulty": "easy",
+    "question": "What color is Mars often called?",
+    "options": ["Blue Planet", "Red Planet", "Ringed Planet", "Green Planet"],
+    "correctIndex": 1
+  },
+
+  {
+    "difficulty": "easy",
+    "question": "What is the name of NASA’s first successful Mars rover?",
+    "options": ["Opportunity", "Curiosity", "Sojourner", "Spirit"],
+    "correctIndex": 2
+  },
+  {
+    "difficulty": "easy",
+    "question": "The thin atmosphere on Mars is mostly:",
+    "options": ["Nitrogen", "Oxygen", "Carbon Dioxide", "Hydrogen"],
+    "correctIndex": 2
+  },
+  {
+    "difficulty": "easy",
+    "question": "What are Mars rovers used to search for?",
+    "options": ["Dinosaurs", "Life and ancient water", "Gold", "Aliens"],
+    "correctIndex": 1
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which rover found evidence of past water?",
+    "options": ["Opportunity", "Voyager", "Dragonfly", "Orion"],
+    "correctIndex": 0
+  },
+  {
+    "difficulty": "easy",
+    "question": "Perseverance carries a small helicopter named:",
+    "options": ["Eagle", "Ingenuity", "Flyer", "Buzz"],
+    "correctIndex": 1
+  },
+
+  {
+    "difficulty": "intermediate",
+    "question": "Curiosity landed using what dramatic system?",
+    "options": ["Parachute-only touchdown", "Sky Crane", "Bouncy airbags", "Rocket landing like Falcon 9"],
+    "correctIndex": 1
+  },
+  {
+    "difficulty": "intermediate",
+    "question": "Which rover operated for nearly 15 years on Mars?",
+    "options": ["Spirit", "Perseverance", "Opportunity", "Pathfinder"],
+    "correctIndex": 2
+  },
+  {
+    "difficulty": "intermediate",
+    "question": "Mars has how many small moons?",
+    "options": ["1", "2", "3", "4"],
+    "correctIndex": 1
+  },
+  {
+    "difficulty": "intermediate",
+    "question": "Which rover used a robotic arm with a drill to collect rock samples?",
+    "options": ["Pathfinder", "Curiosity", "Viking 1", "Mariner 4"],
+    "correctIndex": 1
+  },
+  {
+    "difficulty": "intermediate",
+    "question": "Mars appears red because of:",
+    "options": ["Molten lava everywhere", "Iron oxide dust", "Crystalline rubies", "Thick red fog"],
+    "correctIndex": 1
+  },
+
+  {
+    "difficulty": "intermediate",
+    "question": "What is Jezero Crater famous for?",
+    "options": ["Olympus Mons location", "Evidence of ancient river delta", "Active volcano", "Landing site of Sojourner"],
+    "correctIndex": 1
+  },
+  {
+    "difficulty": "intermediate",
+    "question": "Which rover discovered silica-rich soil, supporting ancient habitability?",
+    "options": ["Viking 2", "Spirit", "Phoenix", "Dragonfly"],
+    "correctIndex": 1
+  },
+  {
+    "difficulty": "intermediate",
+    "question": "What is the approximate length of one sol?",
+    "options": ["24h 00m", "24h 37m", "23h 12m", "26h 48m"],
+    "correctIndex": 1
+  },
+  {
+    "difficulty": "intermediate",
+    "question": "Perseverance’s main science mission focuses on:",
+    "options": ["Growing plants", "Sample caching for return", "Mining ice for astronauts", "Filming storms"],
+    "correctIndex": 1
+  },
+  {
+    "difficulty": "intermediate",
+    "question": "Which rover became stuck in sand in 2009?",
+    "options": ["Opportunity", "Spirit", "Curiosity", "Sojourner"],
+    "correctIndex": 1
+  },
+
+  {
+    "difficulty": "hard",
+    "question": "Which instrument detects organic molecules on Mars?",
+    "options": ["Mastcam-Z", "SAM (Sample Analysis at Mars)", "MOXIE", "MEDA"],
+    "correctIndex": 1
+  },
+  {
+    "difficulty": "hard",
+    "question": "MOXIE on Perseverance tests production of what resource?",
+    "options": ["Water", "Fuel from soil", "Oxygen from CO2", "Nuclear power"],
+    "correctIndex": 2
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which Mars rover carried the MER (Mars Exploration Rover) Panoramic Camera?",
+    "options": ["Curiosity", "Opportunity and Spirit", "Sojourner", "Perseverance"],
+    "correctIndex": 1
+  },
+  {
+    "difficulty": "hard",
+    "question": "The primary landing technique before Curiosity was:",
+    "options": ["Supersonic retro rockets", "Skycrane", "Airbags with retro rockets", "Vertical Falcon-style landing"],
+    "correctIndex": 2
+  },
+  {
+    "difficulty": "hard",
+    "question": "Where is the largest volcano in the Solar System located?",
+    "options": ["Mars (Olympus Mons)", "Venus (Maat Mons)", "Io", "Earth (Mauna Loa)"],
+    "correctIndex": 0
+  },
+
+  {
+    "difficulty": "hard",
+    "question": "Which rover has a plutonium-based power source?",
+    "options": ["Sojourner", "Phoenix", "Curiosity", "None have nuclear sources"],
+    "correctIndex": 2
+  },
+  {
+    "difficulty": "hard",
+    "question": "When did Opportunity officially stop operating?",
+    "options": ["2003", "2008", "2019", "2021"],
+    "correctIndex": 2
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which rover explored Gale Crater?",
+    "options": ["Curiosity", "Spirit", "Perseverance", "Pathfinder"],
+    "correctIndex": 0
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which mission delivered the first direct evidence of subsurface ice on Mars?",
+    "options": ["Phoenix lander", "Viking 1", "Opportunity rover", "Curiosity rover"],
+    "correctIndex": 0
+  },
+  {
+    "difficulty": "hard",
+    "question": "Mars lost most of its atmosphere because:",
+    "options": ["Huge asteroid impact", "Lack of magnetic field", "Frequent dust storms remove air", "Volcanoes absorbed gases"],
+    "correctIndex": 1
+  }
+]
